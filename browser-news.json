@@ -1,10 +1,16 @@
 {
-  "collectedAt": "2026-12-08T02:59:19.725Z",
+  "collectedAt": "2026-12-09T00:06:17.887Z",
   "sources": [
     {
       "name": "Fujifilm USA",
       "url": "https://newsroom-us.fujifilm.com/press-releases/default.aspx",
       "articles": [
+        {
+          "title": "Fujifilm Announces Firmware Version 1.20 Update for FUJIFILM GFX ETERNA 55 Filmmaking Camera",
+          "url": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-Announces-Firmware-Version-1-20-Update-for-FUJIFILM-GFX-ETERNA-55-Filmmaking-Camera/default.aspx",
+          "dateText": "December 8, 2026",
+          "date": "2026-12-08"
+        },
         {
           "title": "Fujifilm Celebrates the Completion of Manufacturing Facility for Penicillin Antibiotic APIs in Toyama, Japan",
           "url": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-Celebrates-the-Completion-of-Manufacturing-Facility-for-Penicillin-Antibiotic-APIs-in-Toyama-Japan-2026-WP0_EhqV9Q/default.aspx",
