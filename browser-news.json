@@ -1,10 +1,16 @@
 {
-  "collectedAt": "2026-12-10T04:09:33.920Z",
+  "collectedAt": "2026-12-11T06:36:19.231Z",
   "sources": [
     {
       "name": "Fujifilm USA",
       "url": "https://newsroom-us.fujifilm.com/press-releases/default.aspx",
       "articles": [
+        {
+          "title": "Human iPSC-Derived Neuronal Cell Model Contributes to ALS Research",
+          "url": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Human-iPSC-Derived-Neuronal-Cell-Model-Contributes-to-ALS-Research-2026-TbC3H4Kozq/default.aspx",
+          "dateText": "December 10, 2026",
+          "date": "2026-12-10"
+        },
         {
           "title": "Fujifilm Announces Firmware Version 1.20 Update for FUJIFILM GFX ETERNA 55 Filmmaking Camera",
           "url": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-Announces-Firmware-Version-1-20-Update-for-FUJIFILM-GFX-ETERNA-55-Filmmaking-Camera/default.aspx",
@@ -630,6 +636,11 @@
       "url": "https://www.globenewswire.com/search/organization/connectwise%CE%B4%2520inc%C2%A7",
       "articles": [
         {
+          "title": "ConnectWise Announces Lemhi as Winner of the PitchIT Competition at IT Nation Connect 2026",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419136/27043/en/connectwise-announces-lemhi-as-winner-of-the-pitchit-competition-at-it-nation-connect-2026.html",
+          "date": "2026-12-10"
+        },
+        {
           "title": "Your RMM Now Investigates Its Own Tickets: ConnectWise Launches Industry’s First Agentic RMM",
           "url": "https://www.globenewswire.com/news-release/2026/10/29/3391328/27043/en/your-rmm-now-investigates-its-own-tickets-connectwise-launches-industry-s-first-agentic-rmm.html",
           "date": "2026-10-29"
@@ -673,11 +684,6 @@
           "title": "ConnectWise Unveils the Industry’s First Predictive Intelligence Platform to Lead the Era of Predictive IT",
           "url": "https://www.globenewswire.com/news-release/2026/06/08/3308024/27043/en/connectwise-unveils-the-industry-s-first-predictive-intelligence-platform-to-lead-the-era-of-predictive-it.html",
           "date": "2026-06-08"
-        },
-        {
-          "title": "ConnectWise Advances AI Leadership with Agentic AI - zofiQ Doesn’t Just Assist, It Executes",
-          "url": "https://www.globenewswire.com/news-release/2026/04/27/3281663/27043/en/connectwise-advances-ai-leadership-with-agentic-ai-zofiq-doesn-t-just-assist-it-executes.html",
-          "date": "2026-04-27"
         }
       ]
     }
