@@ -1,10 +1,16 @@
 {
-  "collectedAt": "2026-12-20T17:46:36.703Z",
+  "collectedAt": "2026-12-21T21:40:38.266Z",
   "sources": [
     {
       "name": "Fujifilm USA",
       "url": "https://newsroom-us.fujifilm.com/press-releases/default.aspx",
       "articles": [
+        {
+          "title": "Fujifilm Introduces instax SQUARE 2™ instant camera - BTS Edition",
+          "url": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Fujifilm-Introduces-instax-SQUARE-2-instant-camera---BTS-Edition/default.aspx",
+          "dateText": "December 20, 2026",
+          "date": "2026-12-20"
+        },
         {
           "title": "Human iPSC-Derived Neuronal Cell Model Contributes to ALS Research",
           "url": "https://newsroom-us.fujifilm.com/press-releases/press-release-details/2026/Human-iPSC-Derived-Neuronal-Cell-Model-Contributes-to-ALS-Research-2026-TbC3H4Kozq/default.aspx",
